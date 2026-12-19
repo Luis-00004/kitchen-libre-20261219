@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
 """Kitchen Libre: staged-top maceration perfume formula.
 
+Mechanism: instead of macerating everything in one jar, the base and
+heart accords rest with half the lavender for 14 days (Jar A), while
+the bright top accord -- mandarin, blackcurrant, petitgrain and the
+remaining lavender -- is prepared separately for 48 hours (Jar B) and
+poured in last. Resting 7 more days after combining keeps the citrus
+and lavender fresh over the warm base rather than flattening them
+during the long maceration.
+
 Writes the entry text deterministically to /output/entry.txt
 (or to the path in the OUTPUT environment variable, for local tests).
 """
